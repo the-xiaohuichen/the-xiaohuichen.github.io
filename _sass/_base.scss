@@ -250,13 +250,16 @@ blockquote {
   text-align: left;
   .contact-icons {
     font-size: 3rem;
+    svg {
+      vertical-align: -0.125em;
+    }
     a {
-      i::before {
+      i::before, svg {
         color: var(--global-text-color);
         transition-property: all 0.2s ease-in-out;
       }
       &:hover {
-        i::before {
+        i::before, svg {
           color: var(--global-theme-color);
         }
       }
