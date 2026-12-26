@@ -138,9 +138,11 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .social .contact-icons { font-size: 3rem; }
 
-.social .contact-icons a i::before { color: var(--global-text-color); transition-property: all 0.2s ease-in-out; }
+.social .contact-icons svg { vertical-align: -0.125em; }
 
-.social .contact-icons a:hover i::before { color: var(--global-theme-color); }
+.social .contact-icons a i::before, .social .contact-icons a svg { color: var(--global-text-color); transition-property: all 0.2s ease-in-out; }
+
+.social .contact-icons a:hover i::before, .social .contact-icons a:hover svg { color: var(--global-theme-color); }
 
 .social .contact-note { font-size: 0.8rem; }
 
