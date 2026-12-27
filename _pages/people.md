@@ -5,11 +5,11 @@ permalink: /people/
 description: Current and past members in my research group.
 nav: true
 nav_order: 1
-display_categories: [PhD,Master,Alumni]
+display_categories: [PhD,Master,Undergraduate,Alumni]
 horizontal: false
 ---
 
-<h2 style="font-size:1.5vw">We are a group of <a href="https://www.usc.edu/">USC</a> researchers in the <a href="https://dornsife.usc.edu/mirl/">Machine Intelligence Research Lab (MIRL)</a>.<br><br> We address foundational and real-world challenges using machine learning and artificial intelligence.</h2>
+<h2 style="font-size:1.5vw">We are a group of researchers addressing foundational and real-world challenges using machine learning and artificial intelligence.</h2>
 
 
 <!-- pages/people.md -->
